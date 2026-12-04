@@ -1,0 +1,3 @@
+interface:
+  display_name: "Go Coding"
+  short_description: "Go conventions for error wrapping and tests"

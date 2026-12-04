@@ -21,6 +21,10 @@ scripts/
 | [grilling](./grilling) | Interviews you relentlessly about a plan, a round of questions at a time |
 | [grill-with-docs](./grill-with-docs) | Grilling plus domain modeling: writes the glossary and ADRs as you go |
 | [domain-modeling](./domain-modeling) | Builds and sharpens a project's glossary and ADRs |
+| [create-implementation-plan](./create-implementation-plan) | Plans a feature as small, tested sub-milestones, grilling you on open decisions first |
+| [coding-guidelines](./coding-guidelines) | Language-agnostic rules for API surface, structure, types, errors, docs and tests |
+| [go-coding](./go-coding) | Go-specific error wrapping and test conventions, on top of coding-guidelines |
+| [rust-coding](./rust-coding) | Rust-specific module layout, on top of coding-guidelines |
 
 ## Install
 

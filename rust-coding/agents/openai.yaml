@@ -1,0 +1,3 @@
+interface:
+  display_name: "Rust Coding"
+  short_description: "Rust-specific conventions for module layout"
