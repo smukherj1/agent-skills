@@ -1,0 +1,3 @@
+interface:
+  display_name: "React Coding"
+  short_description: "React conventions for deep components, hooks, comments and tests"

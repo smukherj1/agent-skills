@@ -25,6 +25,7 @@ scripts/
 | [coding-guidelines](./coding-guidelines) | Language-agnostic rules for API surface, structure, types, errors, docs and tests |
 | [go-coding](./go-coding) | Go-specific error wrapping and test conventions, on top of coding-guidelines |
 | [rust-coding](./rust-coding) | Rust-specific module layout, on top of coding-guidelines |
+| [react-coding](./react-coding) | React component design, hook, comment and test conventions, on top of coding-guidelines |
 
 ## Install
 
