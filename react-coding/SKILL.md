@@ -10,9 +10,13 @@ Also follow the `coding-guidelines` skill. This skill adds only React-specific c
 ## Components
 
 - Split the UI by user-visible features; each component owns one feature end to end.
-- Prefer deep components: little API (props), much user-visible behavior. A component with many props or much state but a small body or little behavior is too shallow; merge it into its parent or move more of the feature into it.
-- More than 3-4 state or lifecycle hooks (`useState`, `useReducer`, `useEffect`, ...) or a large body means the component is too complex. Fix it by:
-  - combining related state into one state type, `useReducer`, or a custom hook that owns the whole behavior;
+- Prefer deep components: little API (props), much user-visible behavior. A component with many
+  props or much state but a small body or little behavior is too shallow; merge it into its parent
+  or move more of the feature into it.
+- More than 3-4 state or lifecycle hooks (`useState`, `useReducer`, `useEffect`, ...) or a large
+  body means the component is too complex. Fix it by:
+  - combining related state into one state type, `useReducer`, or a custom hook that owns the whole
+    behavior;
   - splitting the component along user-visible features.
 
 ## Comments
@@ -23,5 +27,7 @@ Also follow the `coding-guidelines` skill. This skill adds only React-specific c
 
 ## Tests
 
-- Test only the public API: render with props, act as a user would (roles, labels, text, clicks, typing), assert on what is rendered or on callbacks. Never inspect internal state, hooks or child props.
+- Test only the public API: render with props, act as a user would (roles, labels, text, clicks,
+  typing), assert on what is rendered or on callbacks. Never inspect internal state, hooks or child
+  props.
 - Start each test case with a comment on the user-visible scenario it exercises.

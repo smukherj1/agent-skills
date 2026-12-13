@@ -12,6 +12,7 @@ scripts/
   main.py          installer: symlinks skills into each harness's skill directory
   install.sh       runs `main.py install` via uv
   uninstall.sh     runs `main.py uninstall` via uv
+  md.sh            lints and formats Markdown files via rumdl (`--check` to verify only)
 ```
 
 ## Skills

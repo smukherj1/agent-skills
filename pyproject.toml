@@ -5,3 +5,15 @@ description = "Install agent skills by symlinking them into each harness's skill
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
+
+[dependency-groups]
+dev = [
+    "rumdl>=0.4.2",
+]
+
+[tool.rumdl]
+line-length = 100
+enable = ["MD013"]
+
+[tool.rumdl.MD013]
+reflow = true
