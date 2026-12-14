@@ -1,0 +1,3 @@
+interface:
+  display_name: "Explain Diff"
+  short_description: "Explain staged changes as an HTML report"

@@ -27,6 +27,7 @@ scripts/
 | [go-coding](./go-coding) | Go-specific error wrapping and test conventions, on top of coding-guidelines |
 | [rust-coding](./rust-coding) | Rust-specific module layout, on top of coding-guidelines |
 | [react-coding](./react-coding) | React component design, hook, comment and test conventions, on top of coding-guidelines |
+| [explain-diff](./explain-diff) | Explains your staged git changes as an HTML report, at summary, teach-me or expert depth |
 
 ## Install
 
@@ -59,3 +60,11 @@ it is removed when the last skill from this repo is uninstalled.
 Copyright (c) 2026 Matt Pocock, used under the
 [MIT License](./licenses/mattpocock-skills.txt). Each of those skills has a
 `NOTICE.md` that links to both licenses.
+
+`explain-diff` is adapted from
+[Chris-Graffagnino/explain-diff](https://github.com/Chris-Graffagnino/explain-diff), starting from
+commit
+[`fec8132`](https://github.com/Chris-Graffagnino/explain-diff/tree/fec813246040e43108d1c7206b97454ee4c4a201),
+Copyright (c) 2026 Chris Graffagnino, used under the
+[MIT License](./licenses/chris-graffagnino-explain-diff.txt). It has a `NOTICE.md` that links to
+both licenses.
