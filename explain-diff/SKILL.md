@@ -1,6 +1,7 @@
 ---
 name: explain-diff
 description: Explains the staged git changes as a self-contained HTML report at one of three depths: summary (quick triage), teach-me (teaching walkthrough for someone new to the code), or expert (dense analysis with a review-focus map of likely bugs, regressions, and design problems). Use when the user asks to "explain the diff", "explain my staged changes", "what does this change do", or "walk me through these changes" before committing. Do NOT use for verified bug-hunting or review verdicts; hand off to a dedicated code-review pass for that.
+disable-model-invocation: true
 ---
 
 # Explain Diff

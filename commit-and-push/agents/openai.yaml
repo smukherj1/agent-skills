@@ -1,0 +1,5 @@
+interface:
+  display_name: "Commit and Push"
+  short_description: "Commit changes and push them to remote main"
+policy:
+  allow_implicit_invocation: false

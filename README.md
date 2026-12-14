@@ -15,19 +15,47 @@ scripts/
   md.sh            lints and formats Markdown files via rumdl (`--check` to verify only)
 ```
 
+## Skill interface
+
+Each skill directory holds:
+
+- `SKILL.md`: the skill itself. Its frontmatter carries `name` and `description` (what any Agent
+  Skills harness uses to list the skill and decide when to load it) and any harness-specific keys.
+- `agents/openai.yaml`: Codex metadata. `interface.display_name` and `interface.short_description`
+  label the skill in Codex's skill picker.
+- Supporting files the skill links to, such as references and a `NOTICE.md` for adapted skills.
+
+### Invocation
+
+Every skill is either **model-invoked** (the agent may load it on its own when the description
+matches, and you can still call it by name) or **user-invoked** (it runs only when you call it by
+name). Model-invoked is the default.
+
+A user-invoked skill sets both of these, and the two must stay in sync:
+
+| Harness | Setting | Call it with |
+| --- | --- | --- |
+| Claude Code, Pi, OpenCode v2 | `disable-model-invocation: true` in `SKILL.md` frontmatter | `/<skill>` (Pi: `/skill:<skill>`) |
+| Codex | `policy.allow_implicit_invocation: false` in `agents/openai.yaml` | `$<skill>` |
+
+Other harnesses that don't know either key ignore it, so there the skill stays model-invoked.
+
 ## Skills
+
+User-invoked skills are marked †.
 
 | Skill | What it does |
 | --- | --- |
 | [grilling](./grilling) | Interviews you relentlessly about a plan, a round of questions at a time |
-| [grill-with-docs](./grill-with-docs) | Grilling plus domain modeling: writes the glossary and ADRs as you go |
+| [grill-with-docs](./grill-with-docs) † | Grilling plus domain modeling: writes the glossary and ADRs as you go |
 | [domain-modeling](./domain-modeling) | Builds and sharpens a project's glossary and ADRs |
-| [create-implementation-plan](./create-implementation-plan) | Plans a feature as small, tested sub-milestones, grilling you on open decisions first |
+| [create-implementation-plan](./create-implementation-plan) † | Plans a feature as small, tested sub-milestones, grilling you on open decisions first |
 | [coding-guidelines](./coding-guidelines) | Language-agnostic rules for API surface, structure, types, errors, docs and tests |
 | [go-coding](./go-coding) | Go-specific error wrapping and test conventions, on top of coding-guidelines |
 | [rust-coding](./rust-coding) | Rust-specific module layout, on top of coding-guidelines |
 | [react-coding](./react-coding) | React component design, hook, comment and test conventions, on top of coding-guidelines |
-| [explain-diff](./explain-diff) | Explains your staged git changes as an HTML report, at summary, teach-me or expert depth |
+| [explain-diff](./explain-diff) † | Explains your staged git changes as an HTML report, at summary, teach-me or expert depth |
+| [commit-and-push](./commit-and-push) † | Stages all changes, commits them with a brief message and pushes to `origin main` |
 
 ## Install
 
